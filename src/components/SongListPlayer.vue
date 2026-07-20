@@ -22,8 +22,8 @@
     <div v-if="currentSong" class="mt-8 p-4 bg-gray-100 dark:bg-gray-800 rounded-lg shadow-inner">
       <h2 class="text-xl font-semibold mb-2">Reproduciendo:</h2>
       <div class="flex items-center space-x-2 sm:space-x-4">
-        <div class="mx-2 p-3 border border-gray-400 rounded-full grid place-center">
-          <font-awesome-icon :class="isPaused ? 'animate-none' : 'animate-spin transition-700 ' " :icon="['fas', 'music']" class="text-blue-500 size-5 sm:size-6 md:size-7" />
+        <div class="mx-2 p-3 border border-gray-400 rounded-full grid place-content-center">
+          <font-awesome-icon :class="isPaused ? 'animate-none' : 'animate-spin duration-700'" :icon="['fas', 'music']" class="text-blue-500 size-5 sm:size-6 md:size-7" />
         </div>
 
         <img
@@ -35,8 +35,7 @@
           <p class="font-bold">{{ currentSong.name }}</p>
           <p class="text-sm text-gray-600 dark:text-gray-400">{{ currentSong.artist }}</p>
         </div>
-        <button @click="toggleGlobalPlayPause" class="relative ml-auto p-2.5 md:p-3 grid place-center rounded-full transition-colors"
-          :class="isPaused ? 'bg-blue-500 hover:bg-blue-700 text-white' : 'bg-blue-500 hover:bg-blue-700 text-white'">
+        <button @click="toggleGlobalPlayPause" class="relative ml-auto p-2.5 md:p-3 grid place-content-center rounded-full transition-colors bg-blue-500 hover:bg-blue-700 text-white">
           <font-awesome-icon v-if="isPaused" :icon="['fas', 'play']" class="w-5 h-5 text-white" />
           <font-awesome-icon v-else :icon="['fas', 'pause']" class="w-5 h-5 text-white" />
         </button>
@@ -64,7 +63,7 @@
 </template>
 
 <script setup>
-import { ref, computed, onMounted, onBeforeUnmount } from 'vue';
+import { ref } from 'vue';
 import SongListItem from './player/SongListItem.vue';
 // import BarAnimationSong from './skeletons/BarAnimationSong.vue'; // No se usa directamente en este template
 
@@ -89,7 +88,7 @@ const currentPlayingSongId = ref(null);
 const isPaused = ref(true);
 const isLoading = ref(false);
 let playPromise = null;
-let isProcessing = ref(false);
+const isProcessing = ref(false);
 
 // --- ESTADO Y FUNCIONES PARA MODALES ---
 // Download Modal
@@ -141,7 +140,10 @@ const playSong = (songToPlay) => {
   if (isProcessing.value) return;
 
   isProcessing.value = true;
-  if (currentPlayingSongId.value === songToPlay.id && !isPaused.value) return;
+  if (currentPlayingSongId.value === songToPlay.id && !isPaused.value) {
+    isProcessing.value = false;
+    return;
+  }
 
   audioPlayer.value.pause();
   audioPlayer.value.currentTime = 0;

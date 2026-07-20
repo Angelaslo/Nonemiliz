@@ -27,7 +27,7 @@
             <DialogPanel class="w-full max-w-sm transform overflow-hidden rounded-2xl
                                 bg-white dark:bg-gray-800 p-6 text-left align-middle shadow-xl transition-all
                                 border dark:border-gray-700 text-gray-900 dark:text-white">
-              <DialogTitle as="h3" class="text-lg sm:xl font-bold leading-6 flex items-center mb-3"
+              <DialogTitle as="h3" class="text-lg sm:text-xl font-bold leading-6 flex items-center mb-3"
                            :class="{
                              'text-green-500': type === 'success',
                              'text-red-500': type === 'error',

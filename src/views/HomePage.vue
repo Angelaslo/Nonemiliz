@@ -5,7 +5,7 @@ import { useRouter } from 'vue-router';
 
 
 const dedicatedCardProps = {
-  title: "Para la agronoma mas hermosa que existe 🫶🏻",
+  title: "Para la contadora mas hermosa que existe 🫶🏻",
   description: "Para mi nonemiliz 🫶🏻.",
   secondaryDescription: "Espero te guste 🫶🏻.",
   linkText: "¡Adelante mi vida!",

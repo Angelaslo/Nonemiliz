@@ -73,13 +73,13 @@ import NotificationModal from './modals/NotificationModal.vue';
 // import ConfirmModal from './modals/ConfirmModal.vue'; // Si lo necesitas
 
 const songs = ref([
-  { id: '1', name: 'Chaachacha', artist: 'JOSEAN LOG', albumArt: 'https://imgs.search.brave.com/o1pQeBVOmGmmueFh02GOjT537xAwcieq1OIesvUGGgo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pMS5z/bmRjZG4uY29tL2Fy/dHdvcmtzLTAwMDMy/ODE2MzMzMS1oMGJq/dTctdDEwODB4MTA4/MC5qcGc', audioSrc: '/music/Chachacha.mp3'},
-  { id: '2', name: 'Me gusta todo de ti', artist: 'BANDA EL RECODO', albumArt: 'https://imgs.search.brave.com/7UPM8kbzX0kbAcO8u3h3qMg59iCXUam2jdtG5rjw1-Q/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zLm14/bWNkbi5uZXQvaW1h/Z2VzLXN0b3JhZ2Uv/YWxidW1zLzkvNy83/LzAvOC80LzI4NDgw/Nzc5XzUwMF81MDAu/anBn', audioSrc: '/music/Me Gusta Todo De Ti.mp3'},
+  { id: '1', name: 'Chaachacha', artist: 'JOSEAN LOG', albumArt: 'https://imgs.search.brave.com/o1pQeBVOmGmmueFh02GOjT537xAwcieq1OIesvUGGgo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pMS5z/bmRjZG4uY29tL2Fy/dHdvcmtzLTAwMDMy/ODE2MzMzMS1oMGJq/dTctdDEwODB4MTA4/MC5qcGc', audioSrc: 'C:\\Users\\angel\\MUSIC\\'},
+  { id: '2', name: 'A mi', artist: 'RELS B', albumArt: 'https://i.pinimg.com/1200x/ab/c1/80/abc18069cdc98c2f0fc4553e309f6883.jpg', audioSrc: '/music/A mi.mp3'},
   { id: '3', name: 'Que bonito es querer', artist: 'ULISES CHAYDEZ', albumArt: 'https://i.pinimg.com/1200x/55/1e/17/551e174f95c2a53b45b9d18434383074.jpg', audioSrc: '/music/Que Bonito Es Querer.mp3'},
-  { id: '4', name: 'Mañana voy a conquistarla', artist: 'GERARDO ORTIZ', albumArt: 'https://imgs.search.brave.com/4XmDM0q-5QPcRRJ4RjD3nvKWYcx-4N2quZGXLMGA14k/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pMS5z/bmRjZG4uY29tL2Fy/dHdvcmtzLUZMUUQy/dWhpSGcyaC0wLXQx/MDgweDEwODAuanBn', audioSrc: '/music/Mañana Voy A Conquistarla.mp3'},
-  { id: '5', name: 'Mi vida eres tu', artist: 'VIRLAN GARCIA', albumArt: 'https://imgs.search.brave.com/s-Mi3JufEavmpxdk5a6GK-h6T807lAGyWWiJ7tF-C-U/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLmF1/ZGlvbWFjay5jb20v/dmlybGFuLWdhcmNp/YS9mNWQ1OTU4Zjhh/LndlYnA_d2lkdGg9/MzYw', audioSrc: '/music/Mi Vida Eres Tu.mp3'},
-  { id: '6', name: 'MMXXs', artist: 'VIRLAN GARCIA', albumArt: 'https://imgs.search.brave.com/m3c7fRUbScayY6mZtTkMDTVAi19U8at8uJI089DzFD4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/c2Fwcy5jb20ubXgv/d3AtY29udGVudC91/cGxvYWRzLzIwMjAv/MDMvVmlybCVDMyVB/MW4tR2FyYyVDMyVB/RGEtTU1YWCVFMiU4/MCU5OXMuanBn', audioSrc: '/music/MMXXs.mp3'},
-  { id: '7', name: 'Verano', artist: 'IRAM GUZMAN', albumArt: 'https://imgs.search.brave.com/KiWaFQIUDoThxp-dCG8WQcD-efY40k1nomB01K-eC9E/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4t/aW1hZ2VzLmR6Y2Ru/Lm5ldC9pbWFnZXMv/Y292ZXIvYjRiNmQ2/M2M1MGE1MThmNWYx/NWVjOTE5ZGE5YWNm/MDkvMjAweDIwMC0w/MDAwMDAtODAtMC0w/LmpwZw', audioSrc: '/music/Verano.mp3'},
+  { id: '4', name: 'Love It', artist: 'RERLS B', albumArt: 'https://i.pinimg.com/736x/ef/7c/ff/ef7cff97a6da7ee530fc61ec39f99423.jpg', audioSrc: '/music/Love It.mp3'},
+  { id: '5', name: 'Suiza', artist: 'CALLE 24', albumArt: 'https://i.pinimg.com/736x/5d/03/e1/5d03e1a3afa18fb4943f40df148798dc.jpg', audioSrc: '/music/Suiza.mp3'},
+  { id: '6', name: 'Pensando en ti', artist: 'LUA', albumArt: 'https://i.pinimg.com/1200x/1d/a4/35/1da435453737ef4c494b0f71f6d205d3.jpg', audioSrc: '/music/Pensando en ti.mp3'},
+  { id: '7', name: 'Dibujame', artist: 'SAMANTHA BARON', albumArt: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa3ngyMNcynjJrJAopi3zaIC6vVHSGBRAudswl_G_l5ja1Ih0rhKSyUXw&s=10', audioSrc: '/music/Dibujame.mp3'},
 ]);
 
 const audioPlayer = ref(null);
